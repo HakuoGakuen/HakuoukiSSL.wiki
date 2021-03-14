@@ -10,5 +10,3 @@
 * [**Hakuo Gakuen Tumblr**](https://hakuogakuen.tumblr.com/)
 * [**Otogelib Tumblr**](https://otogelib.tumblr.com/)
 * [**Otogelib Twitter**](https://twitter.com/otogelib)
-
-### Contact us on [**Tumblr**](https://hakuogakuen.tumblr.com/ask)
