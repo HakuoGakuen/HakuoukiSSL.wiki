@@ -1,0 +1,14 @@
+## Resources
+
+* [**FAQ**](https://docs.google.com/document/d/10XdqLGyPrLjtMaip5bgu8ttlT2OYw9nfTGpIqDcX_8w)
+* [**Installation Guide**](https://docs.google.com/document/d/1AYXDBBD6GTnDk_fBdjlabYx-524N2Ah27UuYoaWcd1Y)
+* [**JP-EN Cheat Sheet**](https://docs.google.com/document/d/14mwXNN0Yr5w5QOdgfkgiQgQbk2QM7QQs2Zb2Y-jgydE)
+* [**Walkthrough & Otogelib Survey**](https://forms.gle/qtRpbuxkKsDg3ZYy8)
+
+## Social Media
+
+* [**Hakuo Gakuen Tumblr**](https://hakuogakuen.tumblr.com/)
+* [**Otogelib Tumblr**](https://otogelib.tumblr.com/)
+* [**Otogelib Twitter**](https://twitter.com/otogelib)
+
+### Contact us on [**Tumblr**](https://hakuogakuen.tumblr.com/ask)
