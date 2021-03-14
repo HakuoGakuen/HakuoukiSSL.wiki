@@ -2,6 +2,8 @@
 
 Hakuouki SSL is a PS Vita exclusive otome game released in 2014 as part of the Hakuouki franchise. As we release the first fan-translation patch of this game into English, we also include this wiki as a centralized hub of information and help pages for any questions or issues you might encounter while playing the game.
 
+You can also check the sidebar on this wiki for a condensed index of the most useful links you might need.
+
 ## Quick Help Links
 Below is an index of links to useful resources you can consult as you play the patch:
 
