@@ -3,7 +3,7 @@
 * [**FAQ**](https://docs.google.com/document/d/10XdqLGyPrLjtMaip5bgu8ttlT2OYw9nfTGpIqDcX_8w)
 * [**Installation Guide**](https://docs.google.com/document/d/1AYXDBBD6GTnDk_fBdjlabYx-524N2Ah27UuYoaWcd1Y)
 * [**JP-EN Cheat Sheet**](https://docs.google.com/document/d/14mwXNN0Yr5w5QOdgfkgiQgQbk2QM7QQs2Zb2Y-jgydE)
-* [**Spoiler-Free Walkthrough**](https://docs.google.com/spreadsheets/d/1tsq4z8LVYWZNZZviRQX4xSAsRcjP5OvIjDnseDfd-uw/edit?usp=sharing)
+* [**Route Walkthroughs**](https://docs.google.com/spreadsheets/d/1tsq4z8LVYWZNZZviRQX4xSAsRcjP5OvIjDnseDfd-uw/edit?usp=sharing)
 * [**Survey for Playthroughs & Future Projects**](https://forms.gle/qtRpbuxkKsDg3ZYy8)
 
 ## Social Media
