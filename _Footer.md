@@ -1,5 +1,7 @@
 ## Contact Us
 
+**For any error reporting or feature requests you would like for the patch, please check [this page](https://github.com/HakuoGakuen/HakuoukiSSL/wiki/How-to-report-errors-or-requests)**
+
 If you have a question that our resources haven't been able to address so far, or thoughts you'd like to share with us regarding the patch, you can message us on the following platforms:
 
 * [**Tumblr Ask Page**](https://hakuogakuen.tumblr.com/ask) 
