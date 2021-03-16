@@ -10,3 +10,5 @@
 * [**Hakuo Gakuen Tumblr**](https://hakuogakuen.tumblr.com/)
 * [**Otogelib Tumblr**](https://otogelib.tumblr.com/)
 * [**Otogelib Twitter**](https://twitter.com/otogelib)
+
+### [Click here if you have an error to report or feature to request](https://github.com/HakuoGakuen/HakuoukiSSL/wiki/How-to-report-errors-or-requests)
