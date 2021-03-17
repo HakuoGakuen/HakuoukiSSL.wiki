@@ -11,7 +11,7 @@ If you:
 *These instructions are written for the desktop browser version of Github.*
 
 1. Visit the **[Issues tab](https://github.com/HakuoGakuen/HakuoukiSSL/issues)** on our GitHub page.
-2. Double check that what you want to report hasn't already featured in the list of issues we have received.
+2. Double check that what you want to report hasn't already featured in the list of issues we have received, in both the *Open* and *Closed* tabs of the Issues page
 3. If your issue hasn't been reported yet, submit a **New Issue** using the **green button** on the right
 
 4. On the issue submission page, **make sure you write a clear title and comment** describing your issue
